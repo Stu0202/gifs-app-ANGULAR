@@ -1,12 +1,10 @@
 <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
-  <gifs-gif-list-item />
+  @for (gif of gifs(); track gif) {
+
+  <gifs-gif-list-item [imageUrl]="gif" />
+
+  }
+
+
 
 </div>
